@@ -118,7 +118,7 @@ function About() {
                 { 
                   image: "/images/director-general-2.jpg", 
                   title: "Director General", 
-                  name: "Krishnadeep Kondabanti" 
+                  name: "Krishnadeep" 
                 },
                 { 
                   image: "/images/deputy-secretary-general.jpg", 
