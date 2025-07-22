@@ -87,68 +87,73 @@ function About() {
           </div>
         </section>
 
-        {/* Organizing Team */}
-        <section className="mb-20">
-          <h2 className="text-4xl font-bold text-center mb-16">Meet the Secretariat</h2>
-          
-          {/* Secretary General */}
-          <div className="flex justify-center mb-16">
-            <div className="text-center group">
-              <div className="relative inline-block">
-                <img 
-                  src="/images/secretary-general.jpg" 
-                  alt="Secretary General"
-                  className="w-40 h-40 rounded-full mx-auto mb-6 object-cover border-4 border-zinc-700 group-hover:border-zinc-600 transition-all duration-300"
-                />
-                <div className="absolute inset-0 rounded-full bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          <section className="mb-20">
+            <h2 className="text-4xl font-bold text-center mb-16">Meet the Secretariat</h2>
+            
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+              {/* Secretary General */}
+              <div className="col-span-2 md:col-span-3 text-center group">
+                <div className="relative inline-block">
+                  <img 
+                    src="/images/secretary-general.jpg" 
+                    alt="Secretary General"
+                    className="w-48 h-48 rounded-full mx-auto mb-6 object-cover border-4 border-zinc-700 
+                    group-hover:scale-105 group-hover:shadow-2xl group-hover:shadow-zinc-700/50 
+                    transition-all duration-300"
+                  />
+                  <div className="absolute inset-0 rounded-full bg-gradient-to-t from-black/50 to-transparent 
+                  opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <h3 className="text-2xl font-semibold">Secretary General</h3>
+                <p className="text-gray-400 text-lg">Akhil Chidugu</p>
               </div>
-              <h3 className="text-2xl font-semibold mb-1">Secretary General</h3>
-              <p className="text-gray-400 text-lg">Akhil Chidugu</p>
+
+              {/* Other Members */}
+              {[
+                { 
+                  image: "/images/director-general.jpg", 
+                  title: "Director General", 
+                  name: "V Aniketh Srivathsa" 
+                },
+                { 
+                  image: "/images/director-general-2.jpg", 
+                  title: "Director General", 
+                  name: "Krishnadeep Kondabanti" 
+                },
+                { 
+                  image: "/images/deputy-secretary-general.jpg", 
+                  title: "Deputy Secretary General", 
+                  name: "Jeevan Sreekar" 
+                },
+                { 
+                  image: "/images/oc-head-1.jpg", 
+                  title: "OC Head", 
+                  name: "S Medha Sri" 
+                },
+                { 
+                  image: "/images/oc-head-2.jpg", 
+                  title: "OC Head", 
+                  name: "Greeshmitha" 
+                }
+              ].map((member, index) => (
+                <div key={index} className="text-center group">
+                  <div className="relative inline-block">
+                    <img 
+                      src={member.image}
+                      alt={member.title}
+                      className="w-36 h-36 rounded-full mx-auto mb-5 object-cover border-3 border-zinc-700 
+                      group-hover:scale-105 group-hover:shadow-2xl group-hover:shadow-zinc-700/50 
+                      transition-all duration-300"
+                    />
+                    <div className="absolute inset-0 rounded-full bg-gradient-to-t from-black/50 to-transparent 
+                    opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  </div>
+                  <h3 className="text-xl font-semibold">{member.title}</h3>
+                  <p className="text-gray-400">{member.name}</p>
+                </div>
+              ))}
             </div>
-          </div>
-          
-          {/* Other Members */}
-          <div className="flex justify-center">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-5xl">
-              <div className="text-center group">
-                <div className="relative inline-block">
-                  <img 
-                    src="/images/director-general.jpg" 
-                    alt="Director General"
-                    className="w-36 h-36 rounded-full mx-auto mb-5 object-cover border-3 border-zinc-700 group-hover:border-zinc-600 transition-all duration-300"
-                  />
-                  <div className="absolute inset-0 rounded-full bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-                <h3 className="text-xl font-semibold mb-1">Director General</h3>
-                <p className="text-gray-400">Jane Smith</p>
-              </div>
-              <div className="text-center group">
-                <div className="relative inline-block">
-                  <img 
-                    src="/images/deputy-secretary-general.jpg" 
-                    alt="Deputy Secretary General"
-                    className="w-36 h-36 rounded-full mx-auto mb-5 object-cover border-3 border-zinc-700 group-hover:border-zinc-600 transition-all duration-300"
-                  />
-                  <div className="absolute inset-0 rounded-full bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-                <h3 className="text-xl font-semibold mb-1">Deputy Secretary General</h3>
-                <p className="text-gray-400">V Aniketh Srivathsa</p>
-              </div>
-              <div className="text-center group">
-                <div className="relative inline-block">
-                  <img 
-                    src="/images/oc-head.jpg" 
-                    alt="OC Head"
-                    className="w-36 h-36 rounded-full mx-auto mb-5 object-cover border-3 border-zinc-700 group-hover:border-zinc-600 transition-all duration-300"
-                  />
-                  <div className="absolute inset-0 rounded-full bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-                <h3 className="text-xl font-semibold mb-1">OC Head</h3>
-                <p className="text-gray-400">Sarah Williams</p>
-              </div>
-            </div>
-          </div>
-        </section>
+          </section>
 
         {/* Secretariat Council Image */}
         <section className="mb-16 relative">
