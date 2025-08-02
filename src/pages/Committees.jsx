@@ -5,15 +5,6 @@ import { Link } from 'react-router-dom';
 function Committees() {
   const committees = [
     {
-      name: "United Nations Security Council",
-      shortName: "UNSC",
-      agenda: "Addressing the Crisis in the Middle East",
-      level: "Advanced",
-      size: "15 Delegates",
-      description: "The UN's most powerful body, responsible for maintaining international peace and security through diplomatic means and enforcement actions.",
-      color: "from-red-900 to-red-800"
-    },
-    {
       name: "Disarmament and International Security Committee",
       shortName: "DISEC",
       agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",

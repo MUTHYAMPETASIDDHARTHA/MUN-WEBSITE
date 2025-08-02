@@ -8,49 +8,6 @@ function CommitteeDetail() {
   
   // Committee data
   const committeeData = {
-    unsc: {
-      name: "United Nations Security Council",
-      shortName: "UNSC",
-      agenda: "Addressing the Crisis in the Middle East",
-      level: "Advanced",
-      size: "15 Delegates",
-      description: "The UN's most powerful body, responsible for maintaining international peace and security.",
-      fullDescription: "The United Nations Security Council is charged with maintaining international peace and security. Its powers include establishing peacekeeping operations, enacting international sanctions, and authorizing military action. The UNSC is the only UN body with the authority to issue binding resolutions on member states.",
-      backgroundGuide: "/guides/unsc-background.pdf",
-      countries: [
-        "United States", "United Kingdom", "France", "Russia", "China",
-        "Germany", "Japan", "Brazil", "India", "South Africa",
-        "UAE", "Albania", "Ghana", "Gabon", "Kenya"
-      ],
-      chairs: [
-        { 
-          name: "John Doe", 
-          role: "Chairperson", 
-          email: "john.doe@cmrcetmun.org",
-          photo: "/images/john-doe.jpg",
-          bio: "John is a final-year International Relations student with 3+ years of MUN experience."
-        },
-        { 
-          name: "Jane Smith", 
-          role: "Vice-Chairperson", 
-          email: "jane.smith@cmrcetmun.org",
-          photo: "/images/jane-smith.jpg",
-          bio: "Jane specializes in international security and has chaired multiple crisis committees."
-        }
-      ],
-      requirements: [
-        "Strong understanding of international relations",
-        "Experience in crisis management",
-        "Ability to think on your feet",
-        "Prior MUN experience recommended"
-      ],
-      preparation: [
-        "Read the UN Charter, especially Chapter V",
-        "Study your country's foreign policy",
-        "Research recent Security Council resolutions",
-        "Understand the P5 veto power dynamics"
-      ]
-    },
     disec: {
       name: "Disarmament and International Security Committee",
       shortName: "DISEC",
@@ -59,22 +16,29 @@ function CommitteeDetail() {
       size: "50 Delegates",
       description: "The First Committee of the UN General Assembly dealing with disarmament.",
       fullDescription: "DISEC deals with disarmament, global challenges and threats to peace that affect the international community. It seeks out solutions to the challenges in the international security regime. Unlike the Security Council, DISEC allows all UN member states to have equal representation.",
-      backgroundGuide: "/guides/disec-background.pdf",
+      backgroundGuide: "/guides/hallticket.pdf",
       countries: ["All UN Member States eligible"],
       chairs: [
         { 
-          name: "Alex Johnson", 
+          name: "TBD", 
           role: "Chairperson", 
-          email: "alex.j@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/alex-johnson.jpg",
-          bio: "Alex is passionate about disarmament and technology policy with extensive debate experience."
+          bio: ""
         },
         { 
-          name: "Sarah Williams", 
+          name: "TBD", 
           role: "Vice-Chairperson", 
-          email: "sarah.w@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/sarah-williams.jpg",
-          bio: "Sarah has a background in cybersecurity and international law."
+          bio: ""
+        },
+        { 
+          name: "TBD", 
+          role: "Rappoteaur", 
+          email: "TBD",
+          photo: "/images/priya-sharma.jpg",
+          bio: ""
         }
       ],
       requirements: [
@@ -102,18 +66,25 @@ function CommitteeDetail() {
       countries: ["47 Member States elected by the UN General Assembly"],
       chairs: [
         { 
-          name: "Michael Chen", 
+          name: "TBD", 
           role: "Chairperson", 
-          email: "michael.c@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/michael-chen.jpg",
-          bio: "Michael is a human rights advocate with a focus on digital privacy and civil liberties."
+          bio: ""
         },
         { 
-          name: "Priya Sharma", 
+          name: "TBD", 
           role: "Vice-Chairperson", 
-          email: "priya.s@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/priya-sharma.jpg",
-          bio: "Priya specializes in international human rights law and data protection policies."
+          bio: ""
+        },
+        { 
+          name: "TBD", 
+          role: "Rappoteaur", 
+          email: "TBD",
+          photo: "/images/priya-sharma.jpg",
+          bio: ""
         }
       ],
       requirements: [
@@ -141,18 +112,25 @@ function CommitteeDetail() {
       countries: ["BJP", "INC", "AAP", "TMC", "DMK", "TDP", "JDU", "SP", "BSP", "CPI(M)", "Others"],
       chairs: [
         { 
-          name: "Rahul Verma", 
+          name: "TBD", 
           role: "Speaker", 
-          email: "rahul.v@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/rahul-verma.jpg",
-          bio: "Rahul is a political science student with deep knowledge of Indian parliamentary procedures."
+          bio: ""
         },
         { 
-          name: "Anjali Patel", 
+          name: "TBD", 
           role: "Deputy Speaker", 
-          email: "anjali.p@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/anjali-patel.jpg",
-          bio: "Anjali has extensive experience in Indian politics and constitutional law."
+          bio: ""
+        },
+        { 
+          name: "TBD", 
+          role: "Rappoteaur", 
+          email: "TBD",
+          photo: "/images/priya-sharma.jpg",
+          bio: ""
         }
       ],
       requirements: [
@@ -180,18 +158,25 @@ function CommitteeDetail() {
       countries: ["Reuters", "BBC", "CNN", "Al Jazeera", "The Hindu", "NYT", "Guardian", "Others"],
       chairs: [
         { 
-          name: "Emily Rodriguez", 
+          name: "TBD", 
           role: "Editor-in-Chief", 
-          email: "emily.r@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/emily-rodriguez.jpg",
-          bio: "Emily is a journalism student with experience in international reporting and digital media."
+          bio: ""
         },
         { 
-          name: "Arjun Mehta", 
+          name: "TBD", 
           role: "Deputy Editor", 
-          email: "arjun.m@cmrcetmun.org",
+          email: "TBD",
           photo: "/images/arjun-mehta.jpg",
-          bio: "Arjun specializes in political journalism and multimedia content creation."
+          bio: ""
+        },
+        { 
+          name: "TBD", 
+          role: "Rappoteaur", 
+          email: "TBD",
+          photo: "/images/priya-sharma.jpg",
+          bio: ""
         }
       ],
       requirements: [
@@ -262,9 +247,16 @@ function CommitteeDetail() {
           </div>
           <div className="bg-zinc-900 p-6 rounded-lg">
             <h3 className="text-sm text-gray-400 mb-2">Document</h3>
-            <a href={committee.backgroundGuide} className="text-blue-400 hover:text-blue-300">
+            <a 
+              href={committee.backgroundGuide}  
+              className="text-blue-400 hover:text-blue-300"
+              target="_blank" 
+              rel="noopener noreferrer" 
+              download
+            >
               Background Guide →
             </a>
+
           </div>
         </div>
 
