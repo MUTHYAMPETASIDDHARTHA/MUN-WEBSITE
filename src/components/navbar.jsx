@@ -16,44 +16,36 @@ function Navbar() {
     { name: 'Register', path: '/register', isButton: true },
   ];
 
-  // Handle scroll effect
+  // Add shadow/opacity after small scroll
   useEffect(() => {
-    const handleScroll = () => {
-      const isScrolled = window.scrollY > 10;
-      setScrolled(isScrolled);
-    };
-
+    const handleScroll = () => setScrolled(window.scrollY > 10);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   // Close mobile menu on route change
-  useEffect(() => {
-    setIsOpen(false);
-  }, [location]);
+  useEffect(() => setIsOpen(false), [location]);
 
   return (
-    <nav 
+    <nav
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        scrolled 
-          ? 'bg-black/40 backdrop-blur-md py-5 shadow-lg' 
-          : 'bg-black/10 backdrop-blur-sm py-8'
+        scrolled
+          ? 'bg-black/30 backdrop-blur-md py-5 shadow-lg'
+          : 'bg-black/5 backdrop-blur-sm py-8'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex justify-between items-center">
-          {/* Logo with animation */}
-          <Link 
-            to="/" 
+          {/* Logo */}
+          <Link
+            to="/"
             className="group flex items-center space-x-2 transition-transform duration-300 hover:scale-105"
           >
-            {/* Logo Image */}
-            <img 
-              src="/images/logo1.png"  // 
-              alt="CMRCET MUN Logo" 
-              className="h-19 w-16 mr-4 rounded-full" 
+            <img
+              src="/images/logo1.png"
+              alt="CMRCET MUN Logo"
+              className="h-19 w-16 mr-4 rounded-full"
             />
-            
             <span className="text-3xl font-bold bg-gradient-to-r from-blue-400 to-purple-600 bg-clip-text text-transparent">
               CMRCET
             </span>
@@ -64,7 +56,7 @@ function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-1">
-            {navLinks.map((link, index) => (
+            {navLinks.map((link, index) =>
               link.isButton ? (
                 <Link
                   key={link.path}
@@ -80,46 +72,45 @@ function Navbar() {
                   onMouseEnter={() => setActiveHover(index)}
                   onMouseLeave={() => setActiveHover(null)}
                   className={`relative px-4 py-3 text-lg font-medium transition-all duration-300 ${
-                    location.pathname === link.path 
-                      ? 'text-white' 
+                    location.pathname === link.path
+                      ? 'text-white'
                       : 'text-gray-300 hover:text-white'
                   }`}
                 >
                   {link.name}
-                  
-                  {/* Animated underline */}
-                  <span 
+                  {/* underline animation */}
+                  <span
                     className={`absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-blue-400 to-purple-600 transform origin-left transition-transform duration-300 ${
-                      location.pathname === link.path 
-                        ? 'scale-x-100' 
-                        : activeHover === index 
-                          ? 'scale-x-100' 
-                          : 'scale-x-0'
+                      location.pathname === link.path
+                        ? 'scale-x-100'
+                        : activeHover === index
+                        ? 'scale-x-100'
+                        : 'scale-x-0'
                     }`}
                   />
                 </Link>
               )
-            ))}
+            )}
           </div>
 
-          {/* Mobile menu button with animation */}
+          {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
             className="md:hidden relative w-8 h-8 flex items-center justify-center group"
             aria-label="Toggle menu"
           >
             <div className="relative w-6 h-5 flex flex-col justify-between">
-              <span 
+              <span
                 className={`w-full h-0.5 bg-white transform transition-all duration-300 ${
                   isOpen ? 'rotate-45 translate-y-2' : ''
                 }`}
               />
-              <span 
+              <span
                 className={`w-full h-0.5 bg-white transition-all duration-300 ${
                   isOpen ? 'opacity-0 scale-0' : ''
                 }`}
               />
-              <span 
+              <span
                 className={`w-full h-0.5 bg-white transform transition-all duration-300 ${
                   isOpen ? '-rotate-45 -translate-y-2' : ''
                 }`}
@@ -128,8 +119,8 @@ function Navbar() {
           </button>
         </div>
 
-        {/* Mobile Navigation with smooth animation */}
-        <div 
+        {/* Mobile Navigation */}
+        <div
           className={`md:hidden overflow-hidden transition-all duration-300 ${
             isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
           }`}
@@ -140,13 +131,17 @@ function Navbar() {
                 key={link.path}
                 to={link.path}
                 className={`block px-4 py-3 rounded-lg transition-all duration-300 transform ${
-                  location.pathname === link.path 
-                    ? 'bg-white/10 text-white translate-x-2' 
+                  location.pathname === link.path
+                    ? 'bg-white/10 text-white translate-x-2'
                     : 'text-gray-300 hover:text-white hover:bg-white/5 hover:translate-x-2'
-                } ${link.isButton ? 'mt-4 bg-gradient-to-r from-blue-500 to-purple-600 text-white text-center font-semibold' : ''}`}
-                style={{ 
+                } ${
+                  link.isButton
+                    ? 'mt-4 bg-gradient-to-r from-blue-500 to-purple-600 text-white text-center font-semibold'
+                    : ''
+                }`}
+                style={{
                   animationDelay: `${index * 50}ms`,
-                  animation: isOpen ? 'slideIn 0.3s ease-out forwards' : ''
+                  animation: isOpen ? 'slideIn 0.3s ease-out forwards' : '',
                 }}
               >
                 {link.name}
@@ -156,7 +151,6 @@ function Navbar() {
         </div>
       </div>
 
-      {/* Add custom animation keyframes */}
       <style jsx>{`
         @keyframes slideIn {
           from {

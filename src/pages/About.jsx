@@ -128,7 +128,7 @@ function About() {
                 { 
                   image: "/images/oc-head-1.jpg", 
                   title: "OC Head", 
-                  name: "S Medha Sri" 
+                  name: "Rishik Mora" 
                 },
                 { 
                   image: "/images/oc-head-2.jpg", 
