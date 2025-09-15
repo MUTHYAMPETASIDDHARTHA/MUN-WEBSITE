@@ -9,7 +9,7 @@ function Committees() {
       shortName: "DISEC",
       agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",
       level: "Beginner-Intermediate",
-      size: "50 Delegates",
+      size: "60 Delegates",
       description: "The First Committee of the UN General Assembly dealing with disarmament, global challenges and threats to peace that affect the international community.",
       color: "from-blue-900 to-blue-800"
     },
@@ -18,7 +18,7 @@ function Committees() {
       shortName: "UNHRC",
       agenda: "Protection of Digital Privacy Rights in the Age of Surveillance",
       level: "Intermediate",
-      size: "47 Delegates",
+      size: "60 Delegates",
       description: "An inter-governmental body responsible for promoting and protecting human rights around the world, addressing violations and making recommendations.",
       color: "from-purple-900 to-purple-800"
     },
@@ -27,7 +27,7 @@ function Committees() {
       shortName: "AIPPM",
       agenda: "Uniform Civil Code: Balancing Unity and Diversity in India",
       level: "Intermediate-Advanced",
-      size: "40 Delegates",
+      size: "60 Delegates",
       description: "A simulation of Indian parliamentary proceedings where delegates represent various political parties to debate and discuss national issues.",
       color: "from-orange-900 to-orange-800"
     },
@@ -36,7 +36,7 @@ function Committees() {
       shortName: "IP",
       agenda: "Covering Global Diplomatic Events and Creating Conference Chronicles",
       level: "All Levels",
-      size: "20 Journalists",
+      size: "40 Journalists",
       description: "Report on committee proceedings, conduct interviews, write articles, and create the official conference newsletter while experiencing journalism in action.",
       color: "from-green-900 to-green-800"
     },
@@ -45,7 +45,7 @@ function Committees() {
       shortName: "WHO",
       agenda: "Global Response to Emerging Pandemics and Strengthening Health Systems",
       level: "Beginner-Intermediate",
-      size: "45 Delegates",
+      size: "60 Delegates",
       description: "A specialized agency of the UN responsible for international public health, guiding global health responses and setting standards for medical practices.",
       color: "from-teal-900 to-teal-800"
     },
@@ -54,7 +54,7 @@ function Committees() {
       shortName: "ECOSOC",
       agenda: "Addressing Economic Inequality and Sustainable Development Goals",
       level: "Intermediate-Advanced",
-      size: "50 Delegates",
+      size: "60 Delegates",
       description: "One of the principal organs of the UN, coordinating economic, social, and environmental work and fostering international cooperation for sustainable growth.",
       color: "from-indigo-900 to-indigo-800"
     }
