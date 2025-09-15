@@ -13,33 +13,15 @@ function CommitteeDetail() {
       shortName: "DISEC",
       agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",
       level: "Beginner-Intermediate",
-      size: "50 Delegates",
+      size: "60 Delegates",
       description: "The First Committee of the UN General Assembly dealing with disarmament.",
       fullDescription: "DISEC deals with disarmament, global challenges and threats to peace that affect the international community. It seeks out solutions to the challenges in the international security regime. Unlike the Security Council, DISEC allows all UN member states to have equal representation.",
       backgroundGuide: "/guides/hallticket.pdf",
       countries: ["All UN Member States eligible"],
       chairs: [
-        { 
-          name: "TBD", 
-          role: "Chairperson", 
-          email: "TBD",
-          photo: "/images/alex-johnson.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Vice-Chairperson", 
-          email: "TBD",
-          photo: "/images/sarah-williams.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Rappoteaur", 
-          email: "TBD",
-          photo: "/images/priya-sharma.jpg",
-          bio: ""
-        }
+        { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/alex-johnson.jpg", bio: "" },
+        { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/sarah-williams.jpg", bio: "" },
+        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
       ],
       requirements: [
         "Basic understanding of UN procedures",
@@ -59,33 +41,15 @@ function CommitteeDetail() {
       shortName: "UNHRC",
       agenda: "Protection of Digital Privacy Rights in the Age of Surveillance",
       level: "Intermediate",
-      size: "47 Delegates",
+      size: "60 Delegates",
       description: "An inter-governmental body responsible for promoting and protecting human rights.",
       fullDescription: "The UNHRC is responsible for strengthening the promotion and protection of human rights around the globe and for addressing situations of human rights violations and making recommendations on them.",
       backgroundGuide: "/guides/unhrc-background.pdf",
       countries: ["47 Member States elected by the UN General Assembly"],
       chairs: [
-        { 
-          name: "TBD", 
-          role: "Chairperson", 
-          email: "TBD",
-          photo: "/images/michael-chen.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Vice-Chairperson", 
-          email: "TBD",
-          photo: "/images/priya-sharma.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Rappoteaur", 
-          email: "TBD",
-          photo: "/images/priya-sharma.jpg",
-          bio: ""
-        }
+        { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/michael-chen.jpg", bio: "" },
+        { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" },
+        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
       ],
       requirements: [
         "Understanding of human rights frameworks",
@@ -105,33 +69,15 @@ function CommitteeDetail() {
       shortName: "AIPPM",
       agenda: "Uniform Civil Code: Balancing Unity and Diversity in India",
       level: "Intermediate-Advanced",
-      size: "40 Delegates",
+      size: "60 Delegates",
       description: "A simulation of Indian parliamentary proceedings.",
       fullDescription: "AIPPM simulates the Indian political landscape where delegates represent various political parties to debate and discuss pressing national issues, following Indian parliamentary procedures.",
       backgroundGuide: "/guides/aippm-background.pdf",
       countries: ["BJP", "INC", "AAP", "TMC", "DMK", "TDP", "JDU", "SP", "BSP", "CPI(M)", "Others"],
       chairs: [
-        { 
-          name: "TBD", 
-          role: "Speaker", 
-          email: "TBD",
-          photo: "/images/rahul-verma.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Deputy Speaker", 
-          email: "TBD",
-          photo: "/images/anjali-patel.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Rappoteaur", 
-          email: "TBD",
-          photo: "/images/priya-sharma.jpg",
-          bio: ""
-        }
+        { name: "TBD", role: "Speaker", email: "TBD", photo: "/images/rahul-verma.jpg", bio: "" },
+        { name: "TBD", role: "Deputy Speaker", email: "TBD", photo: "/images/anjali-patel.jpg", bio: "" },
+        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
       ],
       requirements: [
         "Strong knowledge of Indian politics",
@@ -151,33 +97,15 @@ function CommitteeDetail() {
       shortName: "IP",
       agenda: "Covering Global Diplomatic Events and Creating Conference Chronicles",
       level: "All Levels",
-      size: "20 Journalists",
+      size: "40 Journalists",
       description: "Report on committee proceedings and create conference content.",
       fullDescription: "The International Press corps serves as the media body of the conference, responsible for reporting on all committee proceedings, conducting interviews, writing articles, and creating the official conference newsletter.",
       backgroundGuide: "/guides/ip-background.pdf",
       countries: ["Reuters", "BBC", "CNN", "Al Jazeera", "The Hindu", "NYT", "Guardian", "Others"],
       chairs: [
-        { 
-          name: "TBD", 
-          role: "Editor-in-Chief", 
-          email: "TBD",
-          photo: "/images/emily-rodriguez.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Deputy Editor", 
-          email: "TBD",
-          photo: "/images/arjun-mehta.jpg",
-          bio: ""
-        },
-        { 
-          name: "TBD", 
-          role: "Rappoteaur", 
-          email: "TBD",
-          photo: "/images/priya-sharma.jpg",
-          bio: ""
-        }
+        { name: "TBD", role: "Editor-in-Chief", email: "TBD", photo: "/images/emily-rodriguez.jpg", bio: "" },
+        { name: "TBD", role: "Deputy Editor", email: "TBD", photo: "/images/arjun-mehta.jpg", bio: "" },
+        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
       ],
       requirements: [
         "Strong writing skills",
@@ -191,17 +119,66 @@ function CommitteeDetail() {
         "Learn basic photography/design",
         "Research all committee agendas"
       ]
+    },
+    who: {
+      name: "World Health Organization",
+      shortName: "WHO",
+      agenda: "Global Health Security and Pandemic Preparedness",
+      level: "Intermediate",
+      size: "60 Delegates",
+      description: "A specialized UN agency working on global public health.",
+      fullDescription: "The World Health Organization (WHO) focuses on international public health, coordinating responses to health emergencies, and developing global health policies. Delegates will explore challenges in pandemic preparedness and international cooperation in healthcare.",
+      backgroundGuide: "/guides/who-background.pdf",
+      countries: ["All UN Member States eligible"],
+      chairs: [
+        { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/sofia-ali.jpg", bio: "" },
+        { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/james-lee.jpg", bio: "" },
+        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
+      ],
+      requirements: [
+        "Knowledge of healthcare systems",
+        "Understanding of global health challenges",
+        "Strong research and collaboration skills"
+      ],
+      preparation: [
+        "Review WHO reports on pandemic preparedness",
+        "Study your country’s health policies",
+        "Understand international cooperation frameworks"
+      ]
+    },
+    ecosoc: {
+      name: "United Nations Economic and Social Council",
+      shortName: "ECOSOC",
+      agenda: "Sustainable Development Goals and Global Economic Recovery",
+      level: "Intermediate-Advanced",
+      size: "54 Delegates",
+      description: "Coordinates economic, social, and related work of 15 UN specialized agencies.",
+      fullDescription: "ECOSOC is a principal organ of the United Nations responsible for coordinating the economic, social, and related work of 15 UN specialized agencies. Delegates will deliberate on achieving the Sustainable Development Goals (SDGs) amidst global economic recovery challenges.",
+      backgroundGuide: "/guides/ecosoc-background.pdf",
+      countries: ["54 Member States elected by the UN General Assembly"],
+      chairs: [
+        { name: "TBD", role: "President", email: "TBD", photo: "/images/laura-kim.jpg", bio: "" },
+        { name: "TBD", role: "Vice-President", email: "TBD", photo: "/images/omar-hassan.jpg", bio: "" },
+        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
+      ],
+      requirements: [
+        "Understanding of global economics",
+        "Familiarity with SDGs",
+        "Strong debating and negotiation skills"
+      ],
+      preparation: [
+        "Study the 2030 Agenda for Sustainable Development",
+        "Research your country’s economic policies",
+        "Review ECOSOC resolutions"
+      ]
     }
   };
 
   const committee = committeeData[committeeId];
 
-  // Function to handle registration with pre-selected committee
   const handleRegisterClick = () => {
     navigate('/register', { 
-      state: { 
-        selectedCommittee: committeeId.toUpperCase() 
-      } 
+      state: { selectedCommittee: committeeId.toUpperCase() } 
     });
   };
 
@@ -240,7 +217,6 @@ function CommitteeDetail() {
             <h3 className="text-sm text-gray-400 mb-2">Committee Size</h3>
             <p className="text-2xl font-bold">{committee.size}</p>
           </div>
-          
           <div className="bg-zinc-900 p-6 rounded-lg">
             <h3 className="text-sm text-gray-400 mb-2">Sessions</h3>
             <p className="text-2xl font-bold">6 Sessions</p>
@@ -256,13 +232,12 @@ function CommitteeDetail() {
             >
               Background Guide →
             </a>
-
           </div>
         </div>
 
         {/* Main Content Grid */}
         <div className="grid md:grid-cols-3 gap-8">
-          {/* Left Column - Main Info */}
+          {/* Left Column */}
           <div className="md:col-span-2 space-y-8">
             {/* Agenda */}
             <section className="bg-zinc-900 p-8 rounded-lg">
@@ -271,39 +246,33 @@ function CommitteeDetail() {
               <p className="text-gray-400">{committee.fullDescription}</p>
             </section>
 
-            {/* Executive Board - MOVED HERE */}
+            {/* Executive Board */}
             <section className="bg-zinc-900 p-8 rounded-lg">
               <h2 className="text-2xl font-bold mb-6">Executive Board</h2>
               <div className="grid md:grid-cols-2 gap-6">
                 {committee.chairs.map((chair, index) => (
                   <div key={index} className="bg-zinc-800 p-6 rounded-lg">
                     <div className="flex items-center mb-4">
-                      {/* Profile Photo */}
                       <div className="w-16 h-16 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center mr-4 overflow-hidden">
                         <img 
                           src={chair.photo} 
                           alt={chair.name}
                           className="w-full h-full object-cover"
                           onError={(e) => {
-                            // Fallback to initials if image fails to load
                             e.target.style.display = 'none';
                             e.target.nextSibling.style.display = 'flex';
                           }}
                         />
-                        {/* Fallback initials */}
                         <div className="w-full h-full flex items-center justify-center text-white font-bold text-lg" style={{display: 'none'}}>
                           {chair.name.split(' ').map(n => n[0]).join('')}
                         </div>
                       </div>
-                      
                       <div>
                         <h3 className="text-lg font-semibold text-white">{chair.name}</h3>
                         <p className="text-blue-400 text-sm font-medium">{chair.role}</p>
                       </div>
                     </div>
-                    
                     <p className="text-gray-300 text-sm mb-4">{chair.bio}</p>
-                    
                     <div className="flex items-center">
                       <svg className="w-4 h-4 mr-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -321,9 +290,8 @@ function CommitteeDetail() {
             </section>
           </div>
 
-          {/* Right Column - Sidebar */}
+          {/* Right Column */}
           <div className="space-y-6">
-            {/* Countries/Positions */}
             <section className="bg-zinc-900 p-6 rounded-lg">
               <h3 className="text-xl font-bold mb-4">Available Positions</h3>
               <div className="max-h-64 overflow-y-auto">
@@ -332,16 +300,12 @@ function CommitteeDetail() {
                 ) : (
                   <ul className="space-y-2">
                     {committee.countries.map((country, index) => (
-                      <li key={index} className="text-gray-300 text-sm">
-                        • {country}
-                      </li>
+                      <li key={index} className="text-gray-300 text-sm">• {country}</li>
                     ))}
                   </ul>
                 )}
               </div>
             </section>
-
-            {/* Quick Actions */}
             <section className="bg-gradient-to-r from-blue-900 to-blue-800 p-6 rounded-lg">
               <h3 className="text-xl font-bold mb-4">Ready to Join?</h3>
               <button 

@@ -39,6 +39,24 @@ function Committees() {
       size: "20 Journalists",
       description: "Report on committee proceedings, conduct interviews, write articles, and create the official conference newsletter while experiencing journalism in action.",
       color: "from-green-900 to-green-800"
+    },
+    {
+      name: "World Health Organization",
+      shortName: "WHO",
+      agenda: "Global Response to Emerging Pandemics and Strengthening Health Systems",
+      level: "Beginner-Intermediate",
+      size: "45 Delegates",
+      description: "A specialized agency of the UN responsible for international public health, guiding global health responses and setting standards for medical practices.",
+      color: "from-teal-900 to-teal-800"
+    },
+    {
+      name: "United Nations Economic and Social Council",
+      shortName: "ECOSOC",
+      agenda: "Addressing Economic Inequality and Sustainable Development Goals",
+      level: "Intermediate-Advanced",
+      size: "50 Delegates",
+      description: "One of the principal organs of the UN, coordinating economic, social, and environmental work and fostering international cooperation for sustainable growth.",
+      color: "from-indigo-900 to-indigo-800"
     }
   ];
 
@@ -60,7 +78,7 @@ function Committees() {
             <p className="text-sm text-gray-400">Committees</p>
           </div>
           <div className="bg-zinc-900 p-4 rounded-lg text-center">
-            <h3 className="text-2xl font-bold text-green-500">172+</h3>
+            <h3 className="text-2xl font-bold text-green-500">300+</h3>
             <p className="text-sm text-gray-400">Total Delegates</p>
           </div>
           <div className="bg-zinc-900 p-4 rounded-lg text-center">
