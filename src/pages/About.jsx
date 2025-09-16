@@ -97,8 +97,8 @@ function About() {
                 name: 'Akhil Chidugu',
               },
               {
-                image: '/images/logistics-advisor.jpg',
-                title: 'Logistics Advisor',
+                image: '/images/Chief_Strategist.jpg',
+                title: 'Chief Strategist',
                 name: 'Varun Kokkiligadda',
               },
             ].map((member) => (

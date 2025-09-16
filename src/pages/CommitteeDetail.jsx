@@ -146,32 +146,6 @@ function CommitteeDetail() {
         "Understand international cooperation frameworks"
       ]
     },
-    ecosoc: {
-      name: "United Nations Economic and Social Council",
-      shortName: "ECOSOC",
-      agenda: "Sustainable Development Goals and Global Economic Recovery",
-      level: "Intermediate-Advanced",
-      size: "54 Delegates",
-      description: "Coordinates economic, social, and related work of 15 UN specialized agencies.",
-      fullDescription: "ECOSOC is a principal organ of the United Nations responsible for coordinating the economic, social, and related work of 15 UN specialized agencies. Delegates will deliberate on achieving the Sustainable Development Goals (SDGs) amidst global economic recovery challenges.",
-      backgroundGuide: "/guides/ecosoc-background.pdf",
-      countries: ["54 Member States elected by the UN General Assembly"],
-      chairs: [
-        { name: "TBD", role: "President", email: "TBD", photo: "/images/laura-kim.jpg", bio: "" },
-        { name: "TBD", role: "Vice-President", email: "TBD", photo: "/images/omar-hassan.jpg", bio: "" },
-        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
-      ],
-      requirements: [
-        "Understanding of global economics",
-        "Familiarity with SDGs",
-        "Strong debating and negotiation skills"
-      ],
-      preparation: [
-        "Study the 2030 Agenda for Sustainable Development",
-        "Research your country’s economic policies",
-        "Review ECOSOC resolutions"
-      ]
-    }
   };
 
   const committee = committeeData[committeeId];

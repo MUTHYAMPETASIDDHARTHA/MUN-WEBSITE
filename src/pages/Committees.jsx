@@ -43,14 +43,6 @@ function Committees() {
       size: "60 Delegates",
       description: "A specialized agency of the UN responsible for international public health, guiding global health responses and setting standards for medical practices.",
       color: "from-teal-900 to-teal-800"
-    },
-    {
-      name: "United Nations Economic and Social Council",
-      shortName: "ECOSOC",
-      agenda: "Addressing Economic Inequality and Sustainable Development Goals",
-      size: "60 Delegates",
-      description: "One of the principal organs of the UN, coordinating economic, social, and environmental work and fostering international cooperation for sustainable growth.",
-      color: "from-indigo-900 to-indigo-800"
     }
   ];
 
