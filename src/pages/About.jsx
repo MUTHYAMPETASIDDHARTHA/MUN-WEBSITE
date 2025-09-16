@@ -134,7 +134,12 @@ function About() {
                   image: "/images/oc-head-2.jpg", 
                   title: "OC Head", 
                   name: "Greeshmitha" 
-                }
+                },
+                { 
+                  image: "/images/chief-advisor.png", 
+                  title: "Cheif Advisor", 
+                  name: "Samhitha Vemuri" 
+                },
               ].map((member, index) => (
                 <div key={index} className="text-center group">
                   <div className="relative inline-block">
