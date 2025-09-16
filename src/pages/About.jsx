@@ -123,7 +123,7 @@ function About() {
                 { 
                   image: "/images/deputy-secretary-general.jpg", 
                   title: "Deputy Secretary General", 
-                  name: "Jeevan Sreekar" 
+                  name: "Jeevan Srikar" 
                 },
                 { 
                   image: "/images/oc-head-1.jpg", 
