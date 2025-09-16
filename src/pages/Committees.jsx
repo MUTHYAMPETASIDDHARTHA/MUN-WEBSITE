@@ -8,7 +8,6 @@ function Committees() {
       name: "Disarmament and International Security Committee",
       shortName: "DISEC",
       agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",
-      level: "Beginner-Intermediate",
       size: "60 Delegates",
       description: "The First Committee of the UN General Assembly dealing with disarmament, global challenges and threats to peace that affect the international community.",
       color: "from-blue-900 to-blue-800"
@@ -17,7 +16,6 @@ function Committees() {
       name: "United Nations Human Rights Council",
       shortName: "UNHRC",
       agenda: "Protection of Digital Privacy Rights in the Age of Surveillance",
-      level: "Intermediate",
       size: "60 Delegates",
       description: "An inter-governmental body responsible for promoting and protecting human rights around the world, addressing violations and making recommendations.",
       color: "from-purple-900 to-purple-800"
@@ -26,7 +24,6 @@ function Committees() {
       name: "All India Political Parties Meet",
       shortName: "AIPPM",
       agenda: "Uniform Civil Code: Balancing Unity and Diversity in India",
-      level: "Intermediate-Advanced",
       size: "60 Delegates",
       description: "A simulation of Indian parliamentary proceedings where delegates represent various political parties to debate and discuss national issues.",
       color: "from-orange-900 to-orange-800"
@@ -35,7 +32,6 @@ function Committees() {
       name: "International Press",
       shortName: "IP",
       agenda: "Covering Global Diplomatic Events and Creating Conference Chronicles",
-      level: "All Levels",
       size: "40 Journalists",
       description: "Report on committee proceedings, conduct interviews, write articles, and create the official conference newsletter while experiencing journalism in action.",
       color: "from-green-900 to-green-800"
@@ -44,7 +40,6 @@ function Committees() {
       name: "World Health Organization",
       shortName: "WHO",
       agenda: "Global Response to Emerging Pandemics and Strengthening Health Systems",
-      level: "Beginner-Intermediate",
       size: "60 Delegates",
       description: "A specialized agency of the UN responsible for international public health, guiding global health responses and setting standards for medical practices.",
       color: "from-teal-900 to-teal-800"
@@ -53,7 +48,6 @@ function Committees() {
       name: "United Nations Economic and Social Council",
       shortName: "ECOSOC",
       agenda: "Addressing Economic Inequality and Sustainable Development Goals",
-      level: "Intermediate-Advanced",
       size: "60 Delegates",
       description: "One of the principal organs of the UN, coordinating economic, social, and environmental work and fostering international cooperation for sustainable growth.",
       color: "from-indigo-900 to-indigo-800"
@@ -116,12 +110,7 @@ function Committees() {
                 </div>
                 <div className="flex justify-between items-center">
                   <div className="flex gap-3">
-                    <span className="bg-zinc-800 px-3 py-1 rounded-full text-sm flex items-center">
-                      <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                      </svg>
-                      {committee.level}
-                    </span>
+                    
                     <span className="bg-zinc-800 px-3 py-1 rounded-full text-sm flex items-center">
                       <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
