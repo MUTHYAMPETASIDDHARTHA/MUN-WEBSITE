@@ -2,6 +2,7 @@
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowUpRight, BookOpen, Users, UserPlus } from 'lucide-react';
+import { motion } from 'framer-motion'; // 👈 for animations
 
 function Home() {
   const navigate = useNavigate();
@@ -18,51 +19,28 @@ function Home() {
   ];
 
   return (
-    // add pt-16 to push entire page content below fixed/transparent navbar
     <main className="pt-16">
-      {/* College Banner - Scrolling Marquee */}
-      <section className="w-full bg-black overflow-hidden">
-      {/* Outer container is 200% wide so we can slide half (-50%) */}
-      <div className="flex animate-marquee whitespace-nowrap w-[200%]">
-        {/* First set of images */}
-        <div className="flex w-1/2 justify-center items-center">
-          <img
-            src="/images/cmrcet_logo.jpg"
-            className="h-12 md:h-16 w-auto object-contain mx-1px"
-            alt="CMRCET Logo"
-          />
-          <img
-            src="/images/cmrcet_logo.jpg"
-            className="h-12 md:h-16 w-auto object-contain mx-1px"
-            alt="CMRCET Logo"
-          />
-          <img
-            src="/images/cmrcet_logo.jpg"
-            className="h-12 md:h-16 w-auto object-contain mx-1px"
-            alt="CMRCET Logo"
-          />
-        </div>
+  {/* College Banner - Scrolling Marquee */}
+  <motion.section 
+  className="w-full bg-white overflow-hidden"
+  initial={{ opacity: 0, y: -30 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 1 }}
+>
+  <div className="flex animate-marquee whitespace-nowrap">
+    {/* First set of images */}
+    <div className="flex items-center">
+      <img src="/images/cmrcet_logo.jpg" className="h-16 object-contain" alt="CMRCET Banner"/>
+      <img src="/images/cmrcet_logo.jpg" className="h-16 object-contain" alt="CMRCET Banner"/>
+    </div>
+    {/* Duplicate set for seamless loop */}
+    <div className="flex items-center">
+      <img src="/images/cmrcet_logo.jpg" className="h-16 object-contain" alt="CMRCET Banner"/>
+      <img src="/images/cmrcet_logo.jpg" className="h-16 object-contain" alt="CMRCET Banner"/>
+    </div>
+  </div>
+</motion.section>
 
-        {/* Duplicate set for seamless loop */}
-        <div className="flex w-1/2 justify-center items-center">
-          <img
-            src="/images/cmrcet_logo.jpg"
-            className="h-12 md:h-16 w-auto object-contain mx-1px"
-            alt="CMRCET Logo"
-          />
-          <img
-            src="/images/cmrcet_logo.jpg"
-            className="h-12 md:h-16 w-auto object-contain mx-1px"
-            alt="CMRCET Logo"
-          />
-          <img
-            src="/images/cmrcet_logo.jpg"
-            className="h-12 md:h-16 w-auto object-contain mx-1px"
-            alt="CMRCET Logo"
-          />
-        </div>
-      </div>
-    </section>
 
 
       {/* Hero Section */}
@@ -76,80 +54,84 @@ function Home() {
           backgroundColor: '#000000'
         }}
       >
-        <div className="text-center relative z-10">
+        <motion.div 
+          className="text-center relative z-10"
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, ease: "easeOut" }}
+        >
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
             Welcome to <span className="text-4xl font-bold bg-gradient-to-r from-purple-900 to-blue-400 bg-clip-text text-transparent">CMRCET MUN</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">
             Join us for an enriching Model United Nations experience
           </p>
-        </div>
+        </motion.div>
 
         {/* Scroll Indicator */}
-        <button
+        <motion.button
           onClick={scrollToNextSection}
           className="absolute bottom-[70px] left-1/2 transform -translate-x-1/2 animate-bounce cursor-pointer hover:text-white transition-colors duration-300"
           aria-label="Scroll to next section"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2, duration: 1 }}
         >
-          <svg
-            className="w-6 h-6 text-gray-400 hover:text-white"
-            fill="none"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth="2"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-          >
+          <svg className="w-6 h-6 text-gray-400 hover:text-white" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
             <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
           </svg>
-        </button>
+        </motion.button>
       </section>
 
       {/* Get Started Section */}
       <section id="get-started-section" className="px-4 py-20 bg-black">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-6xl font-thin tracking-tight mb-4 text-white">
-              Get Started
-            </h2>
+          <motion.div 
+            className="text-center mb-16"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <h2 className="text-4xl md:text-6xl font-thin tracking-tight mb-4 text-white">Get Started</h2>
             <div className="h-px w-24 bg-gradient-to-r from-transparent via-gray-500 to-transparent mx-auto mb-6" />
-            <p className="text-lg text-gray-400 font-light">
-              Explore what CMRCET MUN has to offer
-            </p>
-          </div>
+            <p className="text-lg text-gray-400 font-light">Explore what CMRCET MUN has to offer</p>
+          </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {getStartedCards.map(card => (
-              <Link
+            {getStartedCards.map((card, idx) => (
+              <motion.div
                 key={card.path}
-                to={card.path}
-                className="group relative cursor-pointer transform transition-all duration-500 hover:-translate-y-1"
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: idx * 0.2 }}
               >
-                <div className="relative h-full bg-gradient-to-br from-gray-900 to-gray-950 rounded-2xl p-8 border border-gray-800 hover:border-gray-700 overflow-hidden">
-                  <div
-                    className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br ${
-                      card.accent === 'blue'
-                        ? 'from-blue-500/5 to-transparent'
-                        : card.accent === 'purple'
-                        ? 'from-purple-500/5 to-transparent'
-                        : 'from-green-500/5 to-transparent'
-                    }`}
-                  />
-                  <div className="relative z-10">
-                    <div className="flex items-start justify-between mb-6">
-                      <card.icon className="w-10 h-10 text-gray-600 group-hover:text-gray-400 transition-colors duration-300" />
-                      <ArrowUpRight className="w-5 h-5 text-gray-700 group-hover:text-gray-500 transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+                <Link
+                  to={card.path}
+                  className="group relative cursor-pointer transform transition-all duration-500 hover:-translate-y-1"
+                >
+                  <div className="relative h-full bg-gradient-to-br from-gray-900 to-gray-950 rounded-2xl p-8 border border-gray-800 hover:border-gray-700 overflow-hidden">
+                    <div
+                      className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br ${
+                        card.accent === 'blue'
+                          ? 'from-blue-500/5 to-transparent'
+                          : card.accent === 'purple'
+                          ? 'from-purple-500/5 to-transparent'
+                          : 'from-green-500/5 to-transparent'
+                      }`}
+                    />
+                    <div className="relative z-10">
+                      <div className="flex items-start justify-between mb-6">
+                        <card.icon className="w-10 h-10 text-gray-600 group-hover:text-gray-400 transition-colors duration-300" />
+                        <ArrowUpRight className="w-5 h-5 text-gray-700 group-hover:text-gray-500 transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+                      </div>
+                      <h3 className="text-xl font-light mb-3 text-white group-hover:text-white transition-colors">{card.title}</h3>
+                      <p className="text-gray-500 group-hover:text-gray-400 transition-colors leading-relaxed text-sm">{card.description}</p>
                     </div>
-
-                    <h3 className="text-xl font-light mb-3 text-white group-hover:text-white transition-colors">
-                      {card.title}
-                    </h3>
-                    <p className="text-gray-500 group-hover:text-gray-400 transition-colors leading-relaxed text-sm">
-                      {card.description}
-                    </p>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </motion.div>
             ))}
           </div>
         </div>
@@ -158,13 +140,19 @@ function Home() {
       {/* CTA Section */}
       <section className="px-4 py-20 bg-black">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="relative overflow-hidden rounded-2xl">
+          <motion.div
+            className="relative overflow-hidden rounded-2xl"
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
             <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-950" />
             <div
               className="absolute inset-0"
               style={{
                 backgroundImage: `radial-gradient(circle at 20% 50%, rgba(120, 119, 198, 0.05) 0%, transparent 50%),
-                                 radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.03) 0%, transparent 50%)`
+                                   radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.03) 0%, transparent 50%)`
               }}
             />
             <div className="relative z-10 p-12 md:p-16">
@@ -172,15 +160,17 @@ function Home() {
               <p className="text-gray-400 mb-8 text-base md:text-lg font-light max-w-2xl mx-auto">
                 Don't miss out on this incredible opportunity to enhance your diplomatic skills.
               </p>
-              <button
+              <motion.button
                 onClick={() => navigate('/register')}
                 className="group relative inline-flex items-center px-8 py-4 bg-white text-black rounded-full font-medium transition-all duration-300 hover:bg-gray-100 transform hover:scale-105"
+                whileHover={{ scale: 1.07 }}
+                whileTap={{ scale: 0.95 }}
               >
                 <span>Register Now</span>
                 <ArrowUpRight className="w-4 h-4 ml-2 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
-              </button>
+              </motion.button>
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
     </main>

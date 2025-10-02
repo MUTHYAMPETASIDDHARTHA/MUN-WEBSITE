@@ -4,47 +4,48 @@ import { Link } from 'react-router-dom';
 
 function Committees() {
   const committees = [
-    {
-      name: "Disarmament and International Security Committee",
-      shortName: "DISEC",
-      agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",
-      size: "60 Delegates",
-      description: "The First Committee of the UN General Assembly dealing with disarmament, global challenges and threats to peace that affect the international community.",
-      color: "from-blue-900 to-blue-800"
-    },
-    {
-      name: "United Nations Human Rights Council",
-      shortName: "UNHRC",
-      agenda: "Protection of Digital Privacy Rights in the Age of Surveillance",
-      size: "60 Delegates",
-      description: "An inter-governmental body responsible for promoting and protecting human rights around the world, addressing violations and making recommendations.",
-      color: "from-purple-900 to-purple-800"
-    },
-    {
-      name: "All India Political Parties Meet",
-      shortName: "AIPPM",
-      agenda: "Uniform Civil Code: Balancing Unity and Diversity in India",
-      size: "60 Delegates",
-      description: "A simulation of Indian parliamentary proceedings where delegates represent various political parties to debate and discuss national issues.",
-      color: "from-orange-900 to-orange-800"
-    },
-    {
-      name: "International Press",
-      shortName: "IP",
-      agenda: "Covering Global Diplomatic Events and Creating Conference Chronicles",
-      size: "40 Journalists",
-      description: "Report on committee proceedings, conduct interviews, write articles, and create the official conference newsletter while experiencing journalism in action.",
-      color: "from-green-900 to-green-800"
-    },
-    {
-      name: "World Health Organization",
-      shortName: "WHO",
-      agenda: "Global Response to Emerging Pandemics and Strengthening Health Systems",
-      size: "60 Delegates",
-      description: "A specialized agency of the UN responsible for international public health, guiding global health responses and setting standards for medical practices.",
-      color: "from-teal-900 to-teal-800"
-    }
-  ];
+  {
+    name: "Disarmament and International Security Committee",
+    shortName: "DISEC",
+    agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",
+    size: "60 Delegates",
+    description: "The First Committee of the UN General Assembly dealing with disarmament, global challenges and threats to peace that affect the international community.",
+    color: "from-blue-900 to-blue-800"
+  },
+  {
+    name: "United Nations Human Rights Council",
+    shortName: "UNHRC",
+    agenda: "Protection of Digital Privacy Rights in the Age of Surveillance",
+    size: "60 Delegates",
+    description: "An inter-governmental body responsible for promoting and protecting human rights around the world, addressing violations and making recommendations.",
+    color: "from-purple-900 to-purple-800"
+  },
+  {
+    name: "Lok Sabha",
+    shortName: "Lok Sabha",
+    agenda: "Debating National Policies and Legislative Reforms",
+    size: "60 Delegates",
+    description: "The lower house of the Indian Parliament where representatives of the people debate, deliberate, and decide upon important national issues.",
+    color: "from-orange-900 to-orange-800"
+  },
+  {
+    name: "International Press",
+    shortName: "IP",
+    agenda: "Covering Global Diplomatic Events and Creating Conference Chronicles",
+    size: "40 Journalists",
+    description: "Report on committee proceedings, conduct interviews, write articles, and create the official conference newsletter while experiencing journalism in action.",
+    color: "from-green-900 to-green-800"
+  },
+  {
+    name: "Continuous Crisis Committee",
+    shortName: "CCC",
+    agenda: "Dynamic Crisis Management in Global Conflict Scenarios",
+    size: "60 Delegates",
+    description: "A fast-paced committee where delegates respond to unfolding crises, adapt strategies in real-time, and negotiate solutions under pressure.",
+    color: "from-teal-900 to-teal-800"
+  }
+];
+
 
   return (
     <main className="pt-20 px-4 pb-16">

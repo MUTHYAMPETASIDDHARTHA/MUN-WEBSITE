@@ -1,5 +1,18 @@
 // src/pages/Schedule.jsx
 import React, { useState } from 'react';
+import { motion } from 'framer-motion';
+
+const pageVariants = {
+  initial: { opacity: 0, y: 20 },
+  in: { opacity: 1, y: 0 },
+  out: { opacity: 0, y: -20 },
+};
+
+const pageTransition = {
+  type: 'tween',
+  ease: 'anticipate',
+  duration: 0.5,
+};
 
 const Schedule = () => {
   const [activeDay, setActiveDay] = useState(1);
@@ -161,7 +174,14 @@ const Schedule = () => {
   };
 
   return (
-    <div className="min-h-screen bg-black py-16 px-4">
+    <motion.div
+      className="min-h-screen bg-black py-16 px-4"
+      initial="initial"
+      animate="in"
+      exit="out"
+      variants={pageVariants}
+      transition={pageTransition}
+    >
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
@@ -173,46 +193,69 @@ const Schedule = () => {
           </p>
         </div>
 
-        {/* Additional Information - MOVED TO TOP */}
+        {/* Additional Information */}
         <div className="mb-12 grid md:grid-cols-3 gap-6">
-          <div className="bg-gradient-to-br from-purple-900/30 to-indigo-900/30 backdrop-blur-sm rounded-lg p-6 text-center hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300 border border-purple-800/30">
-            <h3 className="text-xl font-semibold text-white mb-2">Dress Code</h3>
-            <p className="text-gray-300">
-              Western Business Formals for all sessions. Traditional attire encouraged for Social Night.
-            </p>
-          </div>
-          
-          <div className="bg-gradient-to-br from-cyan-900/30 to-blue-900/30 backdrop-blur-sm rounded-lg p-6 text-center hover:shadow-lg hover:shadow-cyan-500/20 transition-all duration-300 border border-cyan-800/30">
-            <h3 className="text-xl font-semibold text-white mb-2">Important Note</h3>
-            <p className="text-gray-300">
-              All delegates must carry their ID cards and delegate kits at all times.
-            </p>
-          </div>
-          
-          <div className="bg-gradient-to-br from-pink-900/30 to-purple-900/30 backdrop-blur-sm rounded-lg p-6 text-center hover:shadow-lg hover:shadow-pink-500/20 transition-all duration-300 border border-pink-800/30">
-            <h3 className="text-xl font-semibold text-white mb-2">Contact</h3>
-            <p className="text-gray-300">
-              For schedule queries, contact the organizing committee at schedule@mun.org
-            </p>
-          </div>
-        </div>
+        {[
+          {
+            title: 'Dress Code',
+            desc: 'Western Business Formals for all sessions. Traditional attire encouraged for Social Night.',
+            gradient: 'from-purple-900/30 to-indigo-900/30',
+            glow: 'from-purple-500/50 to-indigo-500/50',
+          },
+          {
+            title: 'Important Note',
+            desc: 'All delegates must carry their ID cards and delegate kits at all times.',
+            gradient: 'from-cyan-900/30 to-blue-900/30',
+            glow: 'from-cyan-400/50 to-blue-400/50',
+          },
+          {
+            title: 'Contact',
+            desc: 'For schedule queries, contact the organizing committee at schedule@mun.org',
+            gradient: 'from-pink-900/30 to-purple-900/30',
+            glow: 'from-pink-500/50 to-purple-500/50',
+          },
+        ].map((info, index) => (
+          <motion.div
+            key={info.title}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.1 * index, duration: 0.5, ease: 'easeOut' }}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.98 }}
+            className="relative rounded-lg"
+          >
+            {/* Glow background */}
+            <motion.div
+              className={`absolute inset-0 rounded-lg blur-3xl`}
+              style={{ zIndex: -1 }}
+              initial={{ opacity: 0 }}
+              whileHover={{ opacity: 1 }}
+              whileTap={{ opacity: 1 }}
+              transition={{ duration: 0.3 }}
+            >
+              <div className={`w-full h-full bg-gradient-to-br ${info.glow}`}></div>
+            </motion.div>
 
-        {/* Enhanced Day Selector */}
+            {/* Main card content */}
+            <div className={`bg-gradient-to-br ${info.gradient} backdrop-blur-sm rounded-lg p-6 text-center border border-gray-700/30`}>
+              <h3 className="text-xl font-semibold text-white mb-2">{info.title}</h3>
+              <p className="text-gray-300">{info.desc}</p>
+            </div>
+          </motion.div>
+        ))}
+      </div>
+      
+        {/* Day Selector */}
         <div className="flex justify-center mb-12">
           <div className="relative">
-            {/* Background indicator */}
             <div className="absolute inset-0 bg-gradient-to-r from-purple-900/20 to-cyan-900/20 rounded-full blur-xl"></div>
             <div className="absolute inset-0 bg-gray-900/50 rounded-full backdrop-blur-sm"></div>
-            
-            {/* Progress bar */}
             <div 
               className="absolute top-0 left-0 h-full bg-gradient-to-r from-purple-600/30 to-cyan-600/30 rounded-full transition-all duration-500"
               style={{ width: `${(activeDay / 3) * 100}%` }}
             ></div>
-            
-            {/* Buttons container */}
             <div className="relative flex items-center p-1">
-              {[1, 2, 3].map((day, index) => (
+              {[1,2,3].map((day, idx) => (
                 <div key={day} className="flex items-center">
                   <button
                     onClick={() => handleDayChange(day)}
@@ -227,12 +270,8 @@ const Schedule = () => {
                       <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-cyan-600 rounded-full animate-pulse"></div>
                     )}
                   </button>
-                  
-                  {/* Connector line */}
-                  {index < 2 && (
-                    <div className={`w-12 h-0.5 transition-all duration-500 ${
-                      day < activeDay ? 'bg-gradient-to-r from-purple-600 to-cyan-600' : 'bg-gray-700'
-                    }`}></div>
+                  {idx < 2 && (
+                    <div className={`w-12 h-0.5 transition-all duration-500 ${day < activeDay ? 'bg-gradient-to-r from-purple-600 to-cyan-600' : 'bg-gray-700'}`}></div>
                   )}
                 </div>
               ))}
@@ -240,17 +279,16 @@ const Schedule = () => {
           </div>
         </div>
 
-        {/* Schedule Content with Animation */}
+        {/* Schedule Content */}
         <div className="max-w-4xl mx-auto">
           <div className={`bg-gradient-to-br from-gray-900/90 to-gray-800/90 backdrop-blur-sm rounded-2xl p-8 shadow-2xl transition-all duration-300 transform border border-gray-800
             ${isTransitioning ? 'opacity-0 scale-95' : 'opacity-100 scale-100'}`}>
             
-            {/* Day Header with Badge */}
+            {/* Day Header */}
             <div className="mb-8 relative">
               <div className="absolute -top-4 -left-4 w-16 h-16 bg-gradient-to-br from-purple-600 to-cyan-600 rounded-full flex items-center justify-center shadow-lg shadow-purple-500/50">
                 <span className="text-2xl font-bold text-white">{activeDay}</span>
               </div>
-              
               <div className="pl-16">
                 <h2 className="text-3xl font-bold text-white mb-2">
                   {scheduleData[activeDay].dayTitle}
@@ -262,40 +300,29 @@ const Schedule = () => {
               </div>
             </div>
 
-            {/* Timeline with reduced spacing */}
+            {/* Timeline */}
             <div className="space-y-3">
               {scheduleData[activeDay].events.map((event, index) => (
                 <div
                   key={`${activeDay}-${index}`}
-                  className="relative pl-8 pb-3 border-l-2 border-purple-700/30 last:border-0 last:pb-0
-                    animate-fadeIn"
+                  className="relative pl-8 pb-3 border-l-2 border-purple-700/30 last:border-0 last:pb-0 animate-fadeIn"
                   style={{ animationDelay: `${index * 100}ms` }}
                 >
-                  {/* Animated Timeline Dot */}
-                  <div className="absolute left-[-9px] top-0 w-4 h-4 bg-gradient-to-br from-purple-500 to-cyan-500 rounded-full
-                    animate-ping"></div>
+                  <div className="absolute left-[-9px] top-0 w-4 h-4 bg-gradient-to-br from-purple-500 to-cyan-500 rounded-full animate-ping"></div>
                   <div className="absolute left-[-9px] top-0 w-4 h-4 bg-gradient-to-br from-purple-500 to-cyan-500 rounded-full shadow-lg shadow-purple-500/50"></div>
-                  
-                  <div className="bg-gray-800/50 backdrop-blur-sm rounded-lg p-4 hover:bg-gray-700/50 transition-all duration-300
-                    hover:shadow-lg hover:shadow-purple-500/20 hover:scale-[1.02] transform border border-gray-700/50">
+                  <div className="bg-gray-800/50 backdrop-blur-sm rounded-lg p-4 hover:bg-gray-700/50 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/20 hover:scale-[1.02] transform border border-gray-700/50">
                     <div className="flex flex-wrap items-start justify-between mb-2">
-                      <h3 className="text-lg font-semibold text-white mb-1 sm:mb-0">
-                        {event.title}
-                      </h3>
+                      <h3 className="text-lg font-semibold text-white mb-1 sm:mb-0">{event.title}</h3>
                       <div className="flex items-center text-cyan-400 text-sm">
                         <span className="mr-1">🕐</span>
                         <span>{event.time}</span>
                       </div>
                     </div>
-                    
                     <div className="flex items-center text-purple-300 mb-2 text-sm">
-                                            <span className="mr-1">📍</span>
+                      <span className="mr-1">📍</span>
                       <span>{event.location}</span>
                     </div>
-                    
-                    <p className="text-gray-300 text-sm leading-relaxed">
-                      {event.description}
-                    </p>
+                    <p className="text-gray-300 text-sm leading-relaxed">{event.description}</p>
                   </div>
                 </div>
               ))}
@@ -303,7 +330,7 @@ const Schedule = () => {
           </div>
         </div>
 
-        {/* Quick Navigation */}
+        {/* Navigation Buttons */}
         <div className="mt-12 text-center">
           <div className="inline-flex items-center space-x-8">
             <button
@@ -349,48 +376,26 @@ const Schedule = () => {
         </div>
       </div>
 
-      {/* Add CSS animations */}
+      {/* CSS Animations */}
       <style jsx>{`
         @keyframes fadeIn {
-          from {
-            opacity: 0;
-            transform: translateY(10px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
+          from { opacity: 0; transform: translateY(10px); }
+          to { opacity: 1; transform: translateY(0); }
         }
-        
-        .animate-fadeIn {
-          animation: fadeIn 0.5s ease-out forwards;
-        }
-        
+        .animate-fadeIn { animation: fadeIn 0.5s ease-out forwards; }
+
         @keyframes ping {
-          75%, 100% {
-            transform: scale(2);
-            opacity: 0;
-          }
+          75%, 100% { transform: scale(2); opacity: 0; }
         }
-        
-        .animate-ping {
-          animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
-        }
-        
+        .animate-ping { animation: ping 2s cubic-bezier(0,0,0.2,1) infinite; }
+
         @keyframes pulse {
-          0%, 100% {
-            opacity: 1;
-          }
-          50% {
-            opacity: .5;
-          }
+          0%, 100% { opacity: 1; }
+          50% { opacity: 0.5; }
         }
-        
-        .animate-pulse {
-          animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-        }
+        .animate-pulse { animation: pulse 2s cubic-bezier(0.4,0,0.6,1) infinite; }
       `}</style>
-    </div>
+    </motion.div>
   );
 };
 

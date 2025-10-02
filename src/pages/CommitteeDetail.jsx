@@ -8,145 +8,148 @@ function CommitteeDetail() {
   
   // Committee data
   const committeeData = {
-    disec: {
-      name: "Disarmament and International Security Committee",
-      shortName: "DISEC",
-      agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",
-      level: "Beginner-Intermediate",
-      size: "60 Delegates",
-      description: "The First Committee of the UN General Assembly dealing with disarmament.",
-      fullDescription: "DISEC deals with disarmament, global challenges and threats to peace that affect the international community. It seeks out solutions to the challenges in the international security regime. Unlike the Security Council, DISEC allows all UN member states to have equal representation.",
-      backgroundGuide: "/guides/hallticket.pdf",
-      countries: ["All UN Member States eligible"],
-      chairs: [
-        { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/alex-johnson.jpg", bio: "" },
-        { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/sarah-williams.jpg", bio: "" },
-        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
-      ],
-      requirements: [
-        "Basic understanding of UN procedures",
-        "Interest in security and technology",
-        "Good research skills",
-        "Beginners welcome!"
-      ],
-      preparation: [
-        "Understand basics of autonomous weapons",
-        "Research your country's stance on AI in warfare",
-        "Read about the Geneva Conventions",
-        "Study DISEC procedure and voting"
-      ]
-    },
-    unhrc: {
-      name: "United Nations Human Rights Council",
-      shortName: "UNHRC",
-      agenda: "Protection of Digital Privacy Rights in the Age of Surveillance",
-      level: "Intermediate",
-      size: "60 Delegates",
-      description: "An inter-governmental body responsible for promoting and protecting human rights.",
-      fullDescription: "The UNHRC is responsible for strengthening the promotion and protection of human rights around the globe and for addressing situations of human rights violations and making recommendations on them.",
-      backgroundGuide: "/guides/unhrc-background.pdf",
-      countries: ["47 Member States elected by the UN General Assembly"],
-      chairs: [
-        { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/michael-chen.jpg", bio: "" },
-        { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" },
-        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
-      ],
-      requirements: [
-        "Understanding of human rights frameworks",
-        "Research skills on privacy laws",
-        "Ability to balance security and privacy concerns",
-        "Intermediate MUN experience helpful"
-      ],
-      preparation: [
-        "Study the Universal Declaration of Human Rights",
-        "Research digital privacy laws in different countries",
-        "Understand surveillance technologies",
-        "Review past UNHRC resolutions"
-      ]
-    },
-    aippm: {
-      name: "All India Political Parties Meet",
-      shortName: "AIPPM",
-      agenda: "Uniform Civil Code: Balancing Unity and Diversity in India",
-      level: "Intermediate-Advanced",
-      size: "60 Delegates",
-      description: "A simulation of Indian parliamentary proceedings.",
-      fullDescription: "AIPPM simulates the Indian political landscape where delegates represent various political parties to debate and discuss pressing national issues, following Indian parliamentary procedures.",
-      backgroundGuide: "/guides/aippm-background.pdf",
-      countries: ["BJP", "INC", "AAP", "TMC", "DMK", "TDP", "JDU", "SP", "BSP", "CPI(M)", "Others"],
-      chairs: [
-        { name: "TBD", role: "Speaker", email: "TBD", photo: "/images/rahul-verma.jpg", bio: "" },
-        { name: "TBD", role: "Deputy Speaker", email: "TBD", photo: "/images/anjali-patel.jpg", bio: "" },
-        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
-      ],
-      requirements: [
-        "Strong knowledge of Indian politics",
-        "Understanding of parliamentary procedures",
-        "Ability to represent party ideologies",
-        "Public speaking skills essential"
-      ],
-      preparation: [
-        "Study your assigned party's manifesto",
-        "Research the Uniform Civil Code debate",
-        "Understand Indian parliamentary procedures",
-        "Review recent political developments"
-      ]
-    },
-    ip: {
-      name: "International Press",
-      shortName: "IP",
-      agenda: "Covering Global Diplomatic Events and Creating Conference Chronicles",
-      level: "All Levels",
-      size: "40 Journalists",
-      description: "Report on committee proceedings and create conference content.",
-      fullDescription: "The International Press corps serves as the media body of the conference, responsible for reporting on all committee proceedings, conducting interviews, writing articles, and creating the official conference newsletter.",
-      backgroundGuide: "/guides/ip-background.pdf",
-      countries: ["Reuters", "BBC", "CNN", "Al Jazeera", "The Hindu", "NYT", "Guardian", "Others"],
-      chairs: [
-        { name: "TBD", role: "Editor-in-Chief", email: "TBD", photo: "/images/emily-rodriguez.jpg", bio: "" },
-        { name: "TBD", role: "Deputy Editor", email: "TBD", photo: "/images/arjun-mehta.jpg", bio: "" },
-        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
-      ],
-      requirements: [
-        "Strong writing skills",
-        "Photography/design skills (bonus)",
-        "Ability to work under deadlines",
-        "No prior MUN experience required"
-      ],
-      preparation: [
-        "Study journalism ethics",
-        "Practice different writing styles",
-        "Learn basic photography/design",
-        "Research all committee agendas"
-      ]
-    },
-    who: {
-      name: "World Health Organization",
-      shortName: "WHO",
-      agenda: "Global Health Security and Pandemic Preparedness",
-      level: "Intermediate",
-      size: "60 Delegates",
-      description: "A specialized UN agency working on global public health.",
-      fullDescription: "The World Health Organization (WHO) focuses on international public health, coordinating responses to health emergencies, and developing global health policies. Delegates will explore challenges in pandemic preparedness and international cooperation in healthcare.",
-      backgroundGuide: "/guides/who-background.pdf",
-      countries: ["All UN Member States eligible"],
-      chairs: [
-        { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/sofia-ali.jpg", bio: "" },
-        { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/james-lee.jpg", bio: "" },
-        { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
-      ],
-      requirements: [
-        "Knowledge of healthcare systems",
-        "Understanding of global health challenges",
-        "Strong research and collaboration skills"
-      ],
-      preparation: [
-        "Review WHO reports on pandemic preparedness",
-        "Study your country’s health policies",
-        "Understand international cooperation frameworks"
-      ]
-    },
-  };
+  disec: {
+    name: "Disarmament and International Security Committee",
+    shortName: "DISEC",
+    agenda: "Regulating Autonomous Weapons Systems and AI in Warfare",
+    level: "Beginner-Intermediate",
+    size: "60 Delegates",
+    description: "The First Committee of the UN General Assembly dealing with disarmament.",
+    fullDescription: "DISEC deals with disarmament, global challenges and threats to peace that affect the international community. It seeks out solutions to the challenges in the international security regime. Unlike the Security Council, DISEC allows all UN member states to have equal representation.",
+    backgroundGuide: "/guides/hallticket.pdf",
+    countries: ["All UN Member States eligible"],
+    chairs: [
+      { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/alex-johnson.jpg", bio: "" },
+      { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/sarah-williams.jpg", bio: "" },
+      { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
+    ],
+    requirements: [
+      "Basic understanding of UN procedures",
+      "Interest in security and technology",
+      "Good research skills",
+      "Beginners welcome!"
+    ],
+    preparation: [
+      "Understand basics of autonomous weapons",
+      "Research your country's stance on AI in warfare",
+      "Read about the Geneva Conventions",
+      "Study DISEC procedure and voting"
+    ]
+  },
+  unhrc: {
+    name: "United Nations Human Rights Council",
+    shortName: "UNHRC",
+    agenda: "Protection of Digital Privacy Rights in the Age of Surveillance",
+    level: "Intermediate",
+    size: "60 Delegates",
+    description: "An inter-governmental body responsible for promoting and protecting human rights.",
+    fullDescription: "The UNHRC is responsible for strengthening the promotion and protection of human rights around the globe and for addressing situations of human rights violations and making recommendations on them.",
+    backgroundGuide: "/guides/unhrc-background.pdf",
+    countries: ["47 Member States elected by the UN General Assembly"],
+    chairs: [
+      { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/michael-chen.jpg", bio: "" },
+      { name: "TBD", role: "Vice-Chairperson", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" },
+      { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
+    ],
+    requirements: [
+      "Understanding of human rights frameworks",
+      "Research skills on privacy laws",
+      "Ability to balance security and privacy concerns",
+      "Intermediate MUN experience helpful"
+    ],
+    preparation: [
+      "Study the Universal Declaration of Human Rights",
+      "Research digital privacy laws in different countries",
+      "Understand surveillance technologies",
+      "Review past UNHRC resolutions"
+    ]
+  },
+  loksabha: {
+    name: "Lok Sabha",
+    shortName: "Lok Sabha",
+    agenda: "Debating National Policies and Legislative Reforms",
+    level: "Intermediate-Advanced",
+    size: "60 Delegates",
+    description: "A simulation of the Indian Parliament (Lok Sabha).",
+    fullDescription: "Lok Sabha, the lower house of the Indian Parliament, is simulated to provide delegates with the experience of debating, deliberating, and shaping policies on pressing national issues. Delegates represent political parties, follow Indian parliamentary rules, and engage in dynamic debate.",
+    backgroundGuide: "/guides/loksabha-background.pdf",
+    countries: ["BJP", "INC", "AAP", "TMC", "DMK", "TDP", "JDU", "SP", "BSP", "CPI(M)", "Others"],
+    chairs: [
+      { name: "TBD", role: "Speaker", email: "TBD", photo: "/images/rahul-verma.jpg", bio: "" },
+      { name: "TBD", role: "Deputy Speaker", email: "TBD", photo: "/images/anjali-patel.jpg", bio: "" },
+      { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
+    ],
+    requirements: [
+      "Strong knowledge of Indian politics",
+      "Understanding of parliamentary procedures",
+      "Ability to represent party ideologies",
+      "Public speaking skills essential"
+    ],
+    preparation: [
+      "Study your assigned party's manifesto",
+      "Research major national issues and policy debates",
+      "Understand Indian parliamentary procedures",
+      "Review recent political developments"
+    ]
+  },
+  ip: {
+    name: "International Press",
+    shortName: "IP",
+    agenda: "Covering Global Diplomatic Events and Creating Conference Chronicles",
+    level: "All Levels",
+    size: "40 Journalists",
+    description: "Report on committee proceedings and create conference content.",
+    fullDescription: "The International Press corps serves as the media body of the conference, responsible for reporting on all committee proceedings, conducting interviews, writing articles, and creating the official conference newsletter.",
+    backgroundGuide: "/guides/ip-background.pdf",
+    countries: ["Reuters", "BBC", "CNN", "Al Jazeera", "The Hindu", "NYT", "Guardian", "Others"],
+    chairs: [
+      { name: "TBD", role: "Editor-in-Chief", email: "TBD", photo: "/images/emily-rodriguez.jpg", bio: "" },
+      { name: "TBD", role: "Deputy Editor", email: "TBD", photo: "/images/arjun-mehta.jpg", bio: "" },
+      { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
+    ],
+    requirements: [
+      "Strong writing skills",
+      "Photography/design skills (bonus)",
+      "Ability to work under deadlines",
+      "No prior MUN experience required"
+    ],
+    preparation: [
+      "Study journalism ethics",
+      "Practice different writing styles",
+      "Learn basic photography/design",
+      "Research all committee agendas"
+    ]
+  },
+  ccc: {
+    name: "Continuous Crisis Committee",
+    shortName: "CCC",
+    agenda: "Dynamic Crisis Management in Global Conflict Scenarios",
+    level: "Advanced",
+    size: "60 Delegates",
+    description: "A fast-paced crisis simulation committee.",
+    fullDescription: "The Continuous Crisis Committee (CCC) puts delegates in rapidly changing international situations where they must think on their feet, adapt to unfolding events, and create strategies under constant pressure. Delegates respond to crisis updates and negotiate resolutions in real time.",
+    backgroundGuide: "/guides/ccc-background.pdf",
+    countries: ["Major Powers", "Regional Actors", "Non-State Entities"],
+    chairs: [
+      { name: "TBD", role: "Crisis Director", email: "TBD", photo: "/images/sofia-ali.jpg", bio: "" },
+      { name: "TBD", role: "Vice-Crisis Director", email: "TBD", photo: "/images/james-lee.jpg", bio: "" },
+      { name: "TBD", role: "Rappoteaur", email: "TBD", photo: "/images/priya-sharma.jpg", bio: "" }
+    ],
+    requirements: [
+      "Quick thinking and adaptability",
+      "Strong negotiation skills",
+      "Crisis simulation experience preferred",
+      "Excellent collaboration and creativity"
+    ],
+    preparation: [
+      "Study past global crises",
+      "Research strategies of assigned actors",
+      "Understand crisis simulation procedures",
+      "Stay updated with international relations"
+    ]
+  }
+};
+
 
   const committee = committeeData[committeeId];
 

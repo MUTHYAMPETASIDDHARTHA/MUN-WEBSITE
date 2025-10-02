@@ -1,9 +1,29 @@
 // src/pages/About.jsx
 import React from 'react';
+import { motion } from 'framer-motion';
+
+const pageVariants = {
+  initial: { opacity: 0, y: 20 },
+  in: { opacity: 1, y: 0 },
+  out: { opacity: 0, y: -20 },
+};
+
+const pageTransition = {
+  type: 'tween',
+  ease: 'anticipate',
+  duration: 0.5,
+};
 
 function About() {
   return (
-    <main className="pt-20 px-4 pb-16">
+    <motion.main
+      className="pt-20 px-4 pb-16"
+      initial="initial"
+      animate="in"
+      exit="out"
+      variants={pageVariants}
+      transition={pageTransition}
+    >
       <div className="max-w-7xl mx-auto">
         {/* Hero Section */}
         <section className="text-center mb-20">
@@ -82,8 +102,6 @@ function About() {
         {/* Secretariat Section */}
         <section className="mb-20">
           <h2 className="text-4xl font-bold text-center mb-16">Meet the Secretariat</h2>
-
-          {/* First row: bigger cards */}
           <div className="flex flex-col md:flex-row justify-center gap-12 mb-12">
             {[
               {
@@ -120,7 +138,6 @@ function About() {
             ))}
           </div>
 
-          {/* Second row: Remaining members */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
             {[
               {
@@ -178,7 +195,6 @@ function About() {
           </div>
         </section>
 
-        {/* Secretariat Council Image */}
         <section className="mb-16 relative">
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-zinc-900/50 to-transparent"></div>
           <div className="relative bg-zinc-900/80 py-16 rounded-3xl">
@@ -197,7 +213,7 @@ function About() {
           </div>
         </section>
       </div>
-    </main>
+    </motion.main>
   );
 }
 
