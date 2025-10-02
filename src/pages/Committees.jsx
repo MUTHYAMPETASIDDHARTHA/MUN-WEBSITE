@@ -112,7 +112,7 @@ function Committees() {
                     </span>
                   </div>
                   <Link 
-                    to={`/committees/${committee.shortName.toLowerCase()}`}
+                    to={`/committees/${committee.shortName.toLowerCase().replace(/\s/g, '')}`}
                     className="text-blue-400 hover:text-blue-300 font-semibold flex items-center group-hover:translate-x-1 transition-transform"
                   >
                     Learn More 
@@ -120,6 +120,7 @@ function Committees() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
                   </Link>
+
                 </div>
               </div>
             </div>

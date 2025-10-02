@@ -16,7 +16,7 @@ function CommitteeDetail() {
     size: "60 Delegates",
     description: "The First Committee of the UN General Assembly dealing with disarmament.",
     fullDescription: "DISEC deals with disarmament, global challenges and threats to peace that affect the international community. It seeks out solutions to the challenges in the international security regime. Unlike the Security Council, DISEC allows all UN member states to have equal representation.",
-    backgroundGuide: "/guides/hallticket.pdf",
+    backgroundGuide: "/guides/disec-background.pdf",
     countries: ["All UN Member States eligible"],
     chairs: [
       { name: "TBD", role: "Chairperson", email: "TBD", photo: "/images/alex-johnson.jpg", bio: "" },

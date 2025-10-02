@@ -198,7 +198,7 @@ const Schedule = () => {
         {[
           {
             title: 'Dress Code',
-            desc: 'Western Business Formals for all sessions. Traditional attire encouraged for Social Night.',
+            desc: 'Business Formals for all sessions. Traditional attire encouraged for Social Night.',
             gradient: 'from-purple-900/30 to-indigo-900/30',
             glow: 'from-purple-500/50 to-indigo-500/50',
           },
